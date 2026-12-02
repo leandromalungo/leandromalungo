@@ -1,6 +1,6 @@
 'use client';
 
-import { Facebook, Github, Instagram, Linkedin } from 'lucide-react';
+import { Facebook, Github, Instagram, Linkedin, MapPin } from 'lucide-react';
 import {
 	FACEBOOK_PROFILE_URL, GITHUB_PROFILE_URL, INSTAGRAM_PROFILE_URL,
 	LINKEDIN_PROFILE_URL,
@@ -21,6 +21,7 @@ export default function ContactFooter() {
 						</nav>
 					</div>
 					<div className="flex flex-col items-center justify-between gap-2 border-t border-black/[0.06] pt-4 text-[11px] text-neutral-400 sm:flex-row">
+						<p className="inline-flex items-center gap-1.5"><MapPin className="h-3.5 w-3.5" />Luanda, Angola · Disponível para colaboração internacional</p>
 						<p>Desenvolvido por Leandro Malungo</p>
 					</div>
 				</div>
