@@ -5,7 +5,6 @@ import {
 	EMAIL_ADDRESS, FACEBOOK_PROFILE_URL, GITHUB_PROFILE_URL, INSTAGRAM_PROFILE_URL,
 	LINKEDIN_PROFILE_URL, LINKTREE_URL, NAV_LINKS,
 } from '@/lib/portfolio-data';
-import { scrollToSection } from './Navbar';
 
 export default function ContactFooter() {
 	return (
@@ -22,7 +21,7 @@ export default function ContactFooter() {
 						</div>
 					</div>
 					<div className="md:col-span-5 grid grid-cols-2 gap-8 md:justify-items-end">
-						<div><h3 className="text-xs font-semibold uppercase tracking-wider text-neutral-400 mb-4">Explorar</h3><ul className="space-y-3 text-sm text-[#555]"><li><a href="#hero" onClick={(e) => { e.preventDefault(); scrollToSection('#hero'); }}>Início</a></li>{NAV_LINKS.map((link) => <li key={link.href}><a href={link.href} onClick={(e) => { e.preventDefault(); scrollToSection(link.href); }}>{link.label}</a></li>)}</ul></div>
+						<div><h3 className="text-xs font-semibold uppercase tracking-wider text-neutral-400 mb-4">Explorar</h3><ul className="space-y-3 text-sm text-[#555]"><li><a href="#hero">Início</a></li>{NAV_LINKS.map((link) => <li key={link.href}><a href={link.href}>{link.label}</a></li>)}</ul></div>
 						<div><h3 className="text-xs font-semibold uppercase tracking-wider text-neutral-400 mb-4">Redes e perfis</h3><ul className="space-y-3 text-sm text-[#555]">
 							<li><a className="inline-flex items-center gap-2 hover:text-black" href={LINKEDIN_PROFILE_URL} target="_blank" rel="noreferrer"><Linkedin className="w-4 h-4" />LinkedIn</a></li>
 							<li><a className="inline-flex items-center gap-2 hover:text-black" href={GITHUB_PROFILE_URL} target="_blank" rel="noreferrer"><Github className="w-4 h-4" />GitHub</a></li>
