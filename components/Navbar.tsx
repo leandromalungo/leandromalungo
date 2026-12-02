@@ -20,6 +20,16 @@ export default function Navbar() {
 					<LeandroMark />
 					<span className="truncate text-[15px] font-bold tracking-[-0.045em] sm:text-[17px]">Leandro Malungo</span>
 				</a>
+				<a
+					href="/cv-leandro-malungo.pdf"
+					download
+					className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#171716] px-4 py-2.5 text-[12px] font-semibold text-white transition-colors hover:bg-[#343431] sm:px-5 sm:text-[13px]"
+				>
+					Baixar CV
+					<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" className="h-4 w-4">
+						<path d="M10 2.75v9.5m0 0 3.5-3.5M10 12.25l-3.5-3.5M3.75 13.75v2.5h12.5v-2.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+					</svg>
+				</a>
 			</div>
 		</header>
 	);
