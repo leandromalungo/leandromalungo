@@ -126,9 +126,6 @@ export default function HeroSection() {
 				</div>
 
 				<div className="mt-12 border-t border-black/[0.08] pt-6 sm:mt-16 sm:pt-8">
-					<p className="mb-6 text-center text-[9px] font-semibold uppercase tracking-[0.14em] text-[#96928B] sm:mb-7 sm:text-[11px] sm:tracking-[0.17em]">
-						Organizações, projectos e comunidades do meu percurso
-					</p>
 					<div className="mx-auto grid w-full max-w-[1050px] grid-cols-2 items-center justify-items-center gap-x-3 gap-y-5 min-[420px]:grid-cols-3 sm:grid-cols-4 sm:gap-x-5 sm:gap-y-7 lg:grid-cols-7 lg:gap-x-4">
 						{EXPERIENCE_LOGOS.map(({ name, src, className }) => (
 							<div key={name} className="flex min-h-[58px] w-full min-w-0 items-center justify-center px-1 sm:min-h-[68px] sm:px-2">
@@ -143,7 +140,6 @@ export default function HeroSection() {
 							</div>
 						))}
 					</div>
-				</div>
 				</div>
 			</div>
 		</section>
