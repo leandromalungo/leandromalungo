@@ -10,7 +10,7 @@ const EXPERIENCE_LOGOS = [
 	{ name: 'Zanecom', src: 'https://www.google.com/s2/favicons?domain=zanecom.ao&sz=128', className: 'max-w-[112px]' },
 	{ name: 'Mundo da Tecnologia', src: 'https://www.google.com/s2/favicons?domain=mundotec.ao&sz=128', className: 'max-w-[94px]' },
 	{ name: 'EcoAngola', src: 'https://www.google.com/s2/favicons?domain=ecoangola.com&sz=128', className: 'max-w-[112px]' },
-	{ name: 'PodNerd', src: 'https://www.google.com/s2/favicons?domain=podnerd.com&sz=128', className: 'max-w-[132px]' },
+	{ name: 'PodNerd', src: '/logos/podnerd.svg', className: 'max-w-[132px]' },
 	{ name: 'ADN Developer', src: 'https://www.google.com/s2/favicons?domain=adndeveloper.com&sz=128', className: 'max-w-[112px]' },
 	{ name: 'HAGRIA Labs', src: 'https://www.google.com/s2/favicons?domain=hagrialabs.com&sz=128', className: 'max-w-[112px]' },
 	{ name: 'Global Shapers Community', src: 'https://commons.wikimedia.org/wiki/Special:Redirect/file/Global_Shapers_Logo.svg', className: 'max-w-[112px]' },
