@@ -1,21 +1,10 @@
 'use client';
 
 import { motion } from 'motion/react';
-import { ArrowDown, ArrowUpRight, Github, Linkedin } from 'lucide-react';
+import { ArrowUpRight, Github, Linkedin } from 'lucide-react';
 import { EMAIL_ADDRESS, GITHUB_PROFILE_URL, LINKEDIN_PROFILE_URL } from '@/lib/portfolio-data';
-import { scrollToSection } from './Navbar';
 
-interface HeroSectionProps {
-	onBookCall: () => void;
-	onSelectHighlight: (item: {
-		title: string;
-		categoryLabel: string;
-		description: string;
-		image: string;
-	}) => void;
-}
-
-export default function HeroSection({ onBookCall, onSelectHighlight }: HeroSectionProps) {
+export default function HeroSection() {
 	return (
 		<section id="hero" className="bg-[#F7F7F5] scroll-mt-16">
 			<div className="max-w-[1240px] mx-auto px-4 sm:px-6 pt-12 pb-14 sm:pt-16 sm:pb-20 lg:pt-24 lg:pb-24">
@@ -39,12 +28,10 @@ export default function HeroSection({ onBookCall, onSelectHighlight }: HeroSecti
 							Para além do código, crio iniciativas, colaboro com comunidades e procuro transformar conhecimento tecnológico em oportunidades e impacto.
 						</p>
 						<div className="mt-8 flex flex-wrap items-center gap-3">
-							<button type="button" onClick={onBookCall} className="inline-flex items-center gap-3 bg-[#141414] hover:bg-neutral-800 text-white rounded-full px-6 py-3.5 text-sm font-medium transition-colors">
+							<button type="button" onClick={() => { window.location.href = `mailto:${EMAIL_ADDRESS}`; }} className="inline-flex items-center gap-3 bg-[#141414] hover:bg-neutral-800 text-white rounded-full px-6 py-3.5 text-sm font-medium transition-colors">
 								Entrar em contacto <ArrowUpRight className="w-4 h-4" />
 							</button>
-							<button type="button" onClick={() => scrollToSection('#projectos')} className="inline-flex items-center gap-2 border border-black/15 hover:bg-white text-[#141414] rounded-full px-6 py-3.5 text-sm font-medium transition-colors">
-								Ver projectos <ArrowDown className="w-4 h-4" />
-							</button>
+							<a href={GITHUB_PROFILE_URL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 border border-black/15 hover:bg-white text-[#141414] rounded-full px-6 py-3.5 text-sm font-medium transition-colors">Ver projectos <ArrowUpRight className="w-4 h-4" /></a>
 						</div>
 						<div className="mt-7 flex flex-wrap items-center gap-5 text-sm text-[#666666]">
 							<a href={LINKEDIN_PROFILE_URL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 hover:text-black"><Linkedin className="w-4 h-4" /> LinkedIn</a>
