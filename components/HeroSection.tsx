@@ -3,7 +3,7 @@
 import { motion } from 'motion/react';
 import { ArrowUpRight, MapPin } from 'lucide-react';
 import Link from 'next/link';
-import { EMAIL_ADDRESS, GITHUB_PROFILE_URL } from '@/lib/portfolio-data';
+import { EMAIL_ADDRESS } from '@/lib/portfolio-data';
 
 // Replace these files in /public/logos when the official PNG assets are ready.
 // The wordmark remains visible until its corresponding PNG is added.
