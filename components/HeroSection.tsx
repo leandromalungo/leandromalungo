@@ -4,16 +4,16 @@ import { motion } from 'motion/react';
 import { ArrowUpRight, MapPin } from 'lucide-react';
 import { EMAIL_ADDRESS, GITHUB_PROFILE_URL } from '@/lib/portfolio-data';
 
-// These names are text placeholders for now. Replace each wordmark with its
-// supplied logo image when the final brand assets are ready.
+// Replace these files in /public/logos when the official PNG assets are ready.
+// The wordmark remains visible until its corresponding PNG is added.
 const EXPERIENCE_LOGOS = [
-	'Zanecom',
-	'Mundo da Tecnologia',
-	'EcoAngola',
-	'PodNerd',
-	'ADN Developer',
-	'HAGRIA Labs',
-	'Global Shapers Community',
+	{ name: 'Zanecom', src: '/logos/zanecom.png' },
+	{ name: 'Mundo da Tecnologia', src: '/logos/mundo-da-tecnologia.png' },
+	{ name: 'EcoAngola', src: '/logos/ecoangola.png' },
+	{ name: 'PodNerd', src: '/logos/podnerd.png' },
+	{ name: 'ADN Developer', src: '/logos/adn-developer.png' },
+	{ name: 'HAGRIA Labs', src: '/logos/hagria-labs.png' },
+	{ name: 'Global Shapers Community', src: '/logos/global-shapers-community.png' },
 ] as const;
 
 export default function HeroSection() {
@@ -130,11 +130,19 @@ export default function HeroSection() {
 						Organizações, projectos e comunidades do meu percurso
 					</p>
 					<div className="grid grid-cols-2 items-center gap-x-5 gap-y-6 sm:grid-cols-4 lg:grid-cols-7 lg:gap-x-4">
-						{EXPERIENCE_LOGOS.map((name) => (
-							<div key={name} className="flex min-h-9 items-center justify-center px-1 text-center">
-								<span className="max-w-[150px] text-[12px] font-bold leading-tight tracking-[-0.04em] text-[#77746E] sm:text-[13px]">
-									{name}
-								</span>
+						{EXPERIENCE_LOGOS.map(({ name, src }) => (
+							<div key={name} className="flex min-h-12 items-center justify-center px-1">
+								<div className="flex h-12 w-full items-center justify-center">
+									<img
+										src={src}
+										alt={`Logótipo de ${name}`}
+										className="max-h-10 max-w-[145px] object-contain"
+										onError={(event) => { event.currentTarget.style.display = 'none'; }}
+									/>
+									<span className="max-w-[150px] text-center text-[12px] font-bold leading-tight tracking-[-0.04em] text-[#77746E] sm:text-[13px]">
+										{name}
+									</span>
+								</div>
 							</div>
 						))}
 					</div>
