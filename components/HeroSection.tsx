@@ -1,69 +1,143 @@
 'use client';
 
 import { motion } from 'motion/react';
-import { ArrowUpRight, Github, Linkedin } from 'lucide-react';
-import { EMAIL_ADDRESS, GITHUB_PROFILE_URL, LINKEDIN_PROFILE_URL } from '@/lib/portfolio-data';
+import { ArrowUpRight, MapPin } from 'lucide-react';
+import { EMAIL_ADDRESS, GITHUB_PROFILE_URL } from '@/lib/portfolio-data';
+
+// These names are text placeholders for now. Replace each wordmark with its
+// supplied logo image when the final brand assets are ready.
+const EXPERIENCE_LOGOS = [
+	'Zanecom',
+	'Mundo da Tecnologia',
+	'EcoAngola',
+	'PodNerd',
+	'ADN Developer',
+	'HAGRIA Labs',
+	'Global Shapers Community',
+] as const;
 
 export default function HeroSection() {
 	return (
-		<section id="hero" className="bg-[#F7F7F5] scroll-mt-16">
-			<div className="max-w-[1240px] mx-auto px-4 sm:px-6 pt-12 pb-14 sm:pt-16 sm:pb-20 lg:pt-24 lg:pb-24">
-				<div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+		<section id="hero" className="scroll-mt-8 bg-[#F7F7F5]">
+			<div className="mx-auto max-w-[1320px] px-5 pb-12 pt-8 sm:px-8 sm:pb-14 sm:pt-10 lg:px-10 lg:pt-12">
+				<div className="grid items-center gap-12 lg:grid-cols-[0.92fr_1.08fr] lg:gap-10 xl:gap-14">
 					<motion.div
-						initial={{ opacity: 0, y: 16 }}
+						initial={{ opacity: 0, y: 18 }}
 						animate={{ opacity: 1, y: 0 }}
-						transition={{ duration: 0.5 }}
-						className="lg:col-span-7"
+						transition={{ duration: 0.55 }}
+						className="max-w-[590px] py-2 lg:py-8"
 					>
-						<p className="text-xs sm:text-sm font-semibold tracking-[0.16em] uppercase text-[#A45B16] mb-5">
-							Desenvolvedor Front-end · Empreendedor de Tecnologia
+						<p className="mb-6 flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.19em] text-[#77736C] sm:text-xs">
+							<span className="h-2 w-2 rounded-full bg-[#D58C4D]" />
+							Software Developer · Technology Founder
 						</p>
-						<h1 className="text-[clamp(2.8rem,7vw,5.6rem)] font-semibold tracking-[-0.055em] leading-[0.98] text-[#141414] max-w-4xl">
+
+						<h1 className="max-w-[620px] text-[clamp(3.15rem,6.2vw,5.65rem)] font-semibold leading-[0.98] tracking-[-0.075em] text-[#171716]">
 							Construo tecnologia para resolver problemas reais.
 						</h1>
-						<p className="mt-7 text-base sm:text-lg leading-[1.7] text-[#525252] max-w-2xl">
-							Sou Leandro Malungo, desenvolvedor de software angolano e estudante de Ciências da Computação. Trabalho na criação de produtos digitais, experiências web e soluções que cruzam engenharia de software, dados e inteligência artificial.
+
+						<p className="mt-7 max-w-[510px] text-[15px] leading-[1.75] text-[#5E5C57] sm:text-[16px]">
+							Sou Leandro Malungo, desenvolvedor de software e empreendedor angolano. Crio produtos digitais que aproximam engenharia de software, inteligência artificial e visão de produto.
 						</p>
-						<p className="mt-3 text-sm sm:text-base leading-[1.7] text-[#666666] max-w-2xl">
-							Para além do código, crio iniciativas, colaboro com comunidades e procuro transformar conhecimento tecnológico em oportunidades e impacto.
-						</p>
-						<div className="mt-8 flex flex-wrap items-center gap-3">
-							<button type="button" onClick={() => { window.location.href = `mailto:${EMAIL_ADDRESS}`; }} className="inline-flex items-center gap-3 bg-[#141414] hover:bg-neutral-800 text-white rounded-full px-6 py-3.5 text-sm font-medium transition-colors">
-								Entrar em contacto <ArrowUpRight className="w-4 h-4" />
-							</button>
-							<a href={GITHUB_PROFILE_URL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 border border-black/15 hover:bg-white text-[#141414] rounded-full px-6 py-3.5 text-sm font-medium transition-colors">Ver projectos <ArrowUpRight className="w-4 h-4" /></a>
+
+						<div className="mt-8 flex flex-wrap items-center gap-4">
+							<a
+								href={`mailto:${EMAIL_ADDRESS}`}
+								className="inline-flex items-center gap-4 rounded-full bg-[#171716] py-1.5 pl-6 pr-2 text-[13px] font-semibold text-white transition-transform hover:-translate-y-0.5"
+							>
+								Vamos conversar
+								<span className="flex h-10 w-10 items-center justify-center rounded-full bg-white text-[#171716]">
+									<ArrowUpRight className="h-4 w-4" />
+								</span>
+							</a>
+
+							<a
+								href={GITHUB_PROFILE_URL}
+								target="_blank"
+								rel="noreferrer"
+								className="text-[13px] font-semibold text-[#4F4D48] underline decoration-black/20 underline-offset-4 transition-colors hover:text-black"
+							>
+								Explorar projectos
+							</a>
 						</div>
-						<div className="mt-7 flex flex-wrap items-center gap-5 text-sm text-[#666666]">
-							<a href={LINKEDIN_PROFILE_URL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 hover:text-black"><Linkedin className="w-4 h-4" /> LinkedIn</a>
-							<a href={GITHUB_PROFILE_URL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 hover:text-black"><Github className="w-4 h-4" /> GitHub</a>
-							<a href={`mailto:${EMAIL_ADDRESS}`} className="inline-flex items-center gap-2 hover:text-black">Email</a>
+
+						<div className="mt-7 inline-flex items-center gap-2 text-[12px] font-medium text-[#77736C]">
+							<MapPin className="h-4 w-4" />
+							Luanda, Angola · A construir com visão global
 						</div>
 					</motion.div>
+
 					<motion.div
-						initial={{ opacity: 0, scale: 0.98 }}
-						animate={{ opacity: 1, scale: 1 }}
-						transition={{ duration: 0.55, delay: 0.08 }}
-						className="lg:col-span-5"
+						initial={{ opacity: 0, y: 14 }}
+						animate={{ opacity: 1, y: 0 }}
+						transition={{ duration: 0.6, delay: 0.08 }}
+						className="grid auto-rows-[minmax(180px,1fr)] grid-cols-2 gap-3 sm:auto-rows-[minmax(205px,1fr)] lg:auto-rows-[minmax(205px,1fr)] lg:grid-cols-3"
 					>
-						<div className="relative max-w-[470px] mx-auto lg:ml-auto">
-							<div className="aspect-[4/5] overflow-hidden bg-[#E6E4DE] rounded-[2rem]">
-								<img src="/1.jpg" alt="Leandro Malungo" className="w-full h-full object-cover object-top" />
-							</div>
-							<div className="absolute -bottom-5 -left-4 sm:-left-8 bg-white px-5 py-4 max-w-[260px]">
-								<p className="text-xs uppercase tracking-[0.14em] text-neutral-500">Com base em</p>
-								<p className="mt-1 text-lg font-semibold text-[#141414]">Luanda, Angola</p>
-								<p className="text-sm text-neutral-600">A construir com visão global.</p>
-							</div>
-							<div className="absolute -top-4 -right-3 sm:-right-5 bg-[#E8D9C6] px-4 py-3 text-sm font-medium text-[#3A2C1F]">
-								Engenharia · Inovação · Impacto
+						<div className="relative row-span-2 min-h-[380px] overflow-hidden rounded-[1.65rem] bg-[#E5E3DE] sm:min-h-[425px] lg:min-h-[430px]">
+							<img
+								src="/1.jpg"
+								alt="Leandro Malungo"
+								className="absolute inset-0 h-full w-full object-cover object-top"
+							/>
+							<div className="absolute inset-x-3 bottom-3 rounded-2xl bg-white/95 px-4 py-3 shadow-sm backdrop-blur-sm sm:inset-x-4 sm:bottom-4">
+								<p className="text-[14px] font-bold tracking-[-0.035em] text-[#171716] sm:text-[15px]">Leandro Malungo</p>
+								<p className="mt-0.5 text-[11px] text-[#77736C] sm:text-xs">Software Developer · Founder</p>
 							</div>
 						</div>
-						<div className="mt-12 grid grid-cols-3 gap-3 text-center">
-							<div><p className="text-xl font-semibold">2026</p><p className="text-[11px] text-neutral-500 mt-1">Reconhecimentos</p></div>
-							<div><p className="text-xl font-semibold">Founder</p><p className="text-[11px] text-neutral-500 mt-1">HAGRIA Labs & ADN</p></div>
-							<div><p className="text-xl font-semibold">Angola</p><p className="text-[11px] text-neutral-500 mt-1">Origem e actuação</p></div>
+
+						<div className="relative flex min-h-[180px] flex-col justify-between overflow-hidden rounded-[1.65rem] bg-[#DDEEDB] p-5 sm:min-h-[205px] sm:p-6">
+							<div className="absolute -right-10 -top-12 h-36 w-36 rounded-full border-[24px] border-white/20" />
+							<h2 className="relative max-w-[190px] text-[clamp(1.2rem,2vw,1.65rem)] font-semibold leading-[1.08] tracking-[-0.06em] text-[#253A2A]">
+								Do conceito à execução.
+							</h2>
+							<p className="relative max-w-[220px] text-[12px] leading-[1.55] text-[#405747] sm:text-[13px]">
+								Transformo desafios em experiências digitais claras, úteis e preparadas para crescer.
+							</p>
+						</div>
+
+						<div className="relative flex min-h-[180px] flex-col justify-between overflow-hidden rounded-[1.65rem] bg-[#ECEBE7] p-5 sm:min-h-[205px] sm:p-6">
+							<span className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#77736C]">Onde estou</span>
+							<div>
+								<p className="text-[clamp(1.25rem,2vw,1.7rem)] font-semibold leading-[1.05] tracking-[-0.06em] text-[#242321]">Luanda, Angola</p>
+								<p className="mt-2 text-[12px] leading-[1.5] text-[#77736C]">Perspectiva local. Ambição global.</p>
+							</div>
+						</div>
+
+						<div className="relative flex min-h-[180px] flex-col justify-between overflow-hidden rounded-[1.65rem] bg-[#DCD2EF] p-5 sm:min-h-[205px] sm:p-6">
+							<div className="absolute -right-8 -top-8 h-28 w-28 rounded-full bg-white/20" />
+							<h2 className="relative max-w-[190px] text-[clamp(1.2rem,2vw,1.65rem)] font-semibold leading-[1.08] tracking-[-0.06em] text-[#382C50]">
+								Founder & builder.
+							</h2>
+							<p className="relative max-w-[220px] text-[12px] leading-[1.55] text-[#514468] sm:text-[13px]">
+								A desenvolver projectos de tecnologia e comunidades através da HAGRIA Labs e da ADN Developer.
+							</p>
+						</div>
+
+						<div className="relative flex min-h-[180px] flex-col justify-between overflow-hidden rounded-[1.65rem] bg-[#F2B27F] p-5 sm:min-h-[205px] sm:p-6">
+							<div className="absolute -right-10 -top-10 h-40 w-40 rounded-full border-[22px] border-white/20" />
+							<h2 className="relative max-w-[190px] text-[clamp(1.2rem,2vw,1.65rem)] font-semibold leading-[1.08] tracking-[-0.06em] text-[#503522]">
+								Software, dados e IA.
+							</h2>
+							<p className="relative max-w-[220px] text-[12px] leading-[1.55] text-[#68482F] sm:text-[13px]">
+								Tecnologia aplicada a problemas reais, pessoas e oportunidades.
+							</p>
 						</div>
 					</motion.div>
+				</div>
+
+				<div className="mt-14 border-t border-black/[0.08] pt-7 sm:mt-16 sm:pt-8">
+					<p className="mb-7 text-center text-[10px] font-semibold uppercase tracking-[0.17em] text-[#96928B] sm:text-[11px]">
+						Organizações, projectos e comunidades do meu percurso
+					</p>
+					<div className="grid grid-cols-2 items-center gap-x-5 gap-y-6 sm:grid-cols-4 lg:grid-cols-7 lg:gap-x-4">
+						{EXPERIENCE_LOGOS.map((name) => (
+							<div key={name} className="flex min-h-9 items-center justify-center px-1 text-center">
+								<span className="max-w-[150px] text-[12px] font-bold leading-tight tracking-[-0.04em] text-[#77746E] sm:text-[13px]">
+									{name}
+								</span>
+							</div>
+						))}
+					</div>
 				</div>
 			</div>
 		</section>
