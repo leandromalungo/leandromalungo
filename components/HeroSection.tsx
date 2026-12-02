@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'motion/react';
-import { ArrowUpRight, MapPin } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 import Link from 'next/link';
 import { EMAIL_ADDRESS } from '@/lib/portfolio-data';
 
@@ -59,11 +59,6 @@ export default function HeroSection() {
 							>
 								Ver projectos <ArrowUpRight className="h-4 w-4" />
 							</Link>
-						</div>
-
-						<div className="mt-7 inline-flex items-center gap-2 text-[12px] font-medium text-[#77736C]">
-							<MapPin className="h-4 w-4" />
-							Luanda, Angola · A construir com visão global
 						</div>
 					</motion.div>
 
