@@ -15,6 +15,7 @@ const EXPERIENCE_LOGOS = [
 	{ name: 'ADN Developer', src: 'https://www.google.com/s2/favicons?domain=adndeveloper.com&sz=128', className: 'max-w-[112px]' },
 	{ name: 'HAGRIA Labs', src: 'https://www.google.com/s2/favicons?domain=hagrialabs.com&sz=128', className: 'max-w-[112px]' },
 	{ name: 'Global Shapers Community', src: 'https://www.google.com/s2/favicons?domain=globalshapers.org&sz=128', className: 'max-w-[112px]' },
+	{ name: 'GGPEN', src: 'https://www.google.com/s2/favicons?domain=ggpen.gov.ao&sz=128', className: 'max-w-[112px]' },
 ] as const;
 
 export default function HeroSection() {
