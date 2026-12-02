@@ -13,7 +13,7 @@ const EXPERIENCE_LOGOS = [
 	{ name: 'PodNerd', src: '/logos/podnerd.svg', className: 'max-w-[132px]' },
 	{ name: 'ADN Developer', src: 'https://www.google.com/s2/favicons?domain=adndeveloper.com&sz=128', className: 'max-w-[112px]' },
 	{ name: 'HAGRIA Labs', src: 'https://www.google.com/s2/favicons?domain=hagrialabs.com&sz=128', className: 'max-w-[112px]' },
-	{ name: 'Global Shapers Community', src: 'https://commons.wikimedia.org/wiki/Special:Redirect/file/Global_Shapers_Logo.svg', className: 'max-w-[112px]' },
+	{ name: 'Global Shapers Community', src: 'https://www.google.com/s2/favicons?domain=globalshapers.org&sz=128', className: 'max-w-[112px]' },
 ] as const;
 
 export default function HeroSection() {
