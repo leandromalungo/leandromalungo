@@ -25,25 +25,25 @@ function LeandroMark() {
 export default function Navbar() {
 	return (
 		<header className="relative z-40 w-full bg-[#F7F7F5]">
-			<div className="mx-auto flex h-[76px] max-w-[1320px] items-center justify-between gap-4 px-5 sm:px-8 lg:h-[88px] lg:px-10">
+			<div className="mx-auto flex min-h-[76px] max-w-[1320px] flex-wrap items-center justify-between gap-x-3 gap-y-2 px-4 py-3 sm:h-[76px] sm:flex-nowrap sm:gap-4 sm:px-8 sm:py-0 lg:h-[88px] lg:px-10">
 				<a
 					href="#hero"
 					aria-label="Leandro Malungo — início"
-					className="flex shrink-0 items-center gap-2.5 text-[#141414]"
+					className="order-1 flex shrink-0 items-center gap-2.5 text-[#141414]"
 				>
 					<LeandroMark />
 					<span className="text-[15px] font-bold tracking-[-0.045em] sm:text-[17px]">Leandro Malungo</span>
 				</a>
 
-				<nav aria-label="Redes e presença online" className="hidden items-center gap-8 text-[13px] font-medium text-[#5C5B58] md:flex">
-					<a href={GITHUB_PROFILE_URL} target="_blank" rel="noreferrer" className="transition-colors hover:text-black">GitHub</a>
-					<a href={LINKEDIN_PROFILE_URL} target="_blank" rel="noreferrer" className="transition-colors hover:text-black">LinkedIn</a>
-					<a href={INSTAGRAM_PROFILE_URL} target="_blank" rel="noreferrer" className="transition-colors hover:text-black">Instagram</a>
+				<nav aria-label="Redes sociais" className="order-3 flex w-full shrink-0 items-center justify-center gap-3 text-[#5C5B58] sm:order-2 sm:w-auto sm:gap-4">
+					<a href={LINKEDIN_PROFILE_URL} target="_blank" rel="noreferrer" aria-label="LinkedIn" title="LinkedIn" className="rounded-full p-2 transition-colors hover:bg-black/5 hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#141414]"><Linkedin className="h-[18px] w-[18px]" /></a>
+					<a href={INSTAGRAM_PROFILE_URL} target="_blank" rel="noreferrer" aria-label="Instagram" title="Instagram" className="rounded-full p-2 transition-colors hover:bg-black/5 hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#141414]"><Instagram className="h-[18px] w-[18px]" /></a>
+					<a href={FACEBOOK_PROFILE_URL} target="_blank" rel="noreferrer" aria-label="Facebook" title="Facebook" className="rounded-full p-2 transition-colors hover:bg-black/5 hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#141414]"><Facebook className="h-[18px] w-[18px]" /></a>
 				</nav>
 
 				<a
 					href={`mailto:${EMAIL_ADDRESS}`}
-					className="inline-flex shrink-0 items-center justify-center rounded-full bg-[#141414] px-5 py-3 text-[12px] font-semibold text-white transition-colors hover:bg-[#343434] sm:px-6 sm:text-[13px]"
+					className="order-2 inline-flex shrink-0 items-center justify-center rounded-full bg-[#141414] px-4 py-2.5 text-[11px] font-semibold text-white transition-colors hover:bg-[#343434] sm:order-3 sm:px-6 sm:py-3 sm:text-[13px]"
 				>
 					Vamos conversar
 				</a>
