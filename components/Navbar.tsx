@@ -1,7 +1,5 @@
 'use client';
 
-import { EMAIL_ADDRESS } from '@/lib/portfolio-data';
-
 function LeandroMark() {
 	return (
 		<svg viewBox="0 0 48 48" role="img" aria-labelledby="leandro-mark-title" className="h-10 w-10 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -21,9 +19,6 @@ export default function Navbar() {
 				<a href="#hero" aria-label="Leandro Malungo — início" className="flex min-w-0 shrink items-center gap-2.5 text-[#141414]">
 					<LeandroMark />
 					<span className="truncate text-[15px] font-bold tracking-[-0.045em] sm:text-[17px]">Leandro Malungo</span>
-				</a>
-				<a href={`mailto:${EMAIL_ADDRESS}`} className="inline-flex shrink-0 items-center justify-center rounded-full bg-[#141414] px-4 py-2.5 text-[11px] font-semibold text-white transition-colors hover:bg-[#343434] sm:px-6 sm:py-3 sm:text-[13px]">
-					Vamos conversar
 				</a>
 			</div>
 		</header>
