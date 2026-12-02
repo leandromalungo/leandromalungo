@@ -34,7 +34,7 @@ export default function HeroSection() {
 							Software Developer · Technology Founder
 						</p>
 
-						<h1 className="max-w-[620px] text-[clamp(3.15rem,6.2vw,5.65rem)] font-semibold leading-[0.98] tracking-[-0.075em] text-[#171716]">
+						<h1 className="max-w-[620px] text-2xl font-semibold leading-tight tracking-[-0.04em] text-[#171716]">
 							Construo tecnologia para resolver problemas reais.
 						</h1>
 
