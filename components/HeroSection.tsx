@@ -137,8 +137,12 @@ export default function HeroSection() {
 										src={src}
 										alt={`Logótipo de ${name}`}
 										className="max-h-10 max-w-[145px] object-contain"
-										onError={(event) => { event.currentTarget.style.display = 'none'; }}
-									/>
+										onLoad={(event) => {
+										const fallback = event.currentTarget.nextElementSibling as HTMLElement | null;
+										if (fallback) fallback.style.display = 'none';
+									}}
+									onError={(event) => { event.currentTarget.style.display = 'none'; }}
+								/>
 									<span className="max-w-[150px] text-center text-[12px] font-bold leading-tight tracking-[-0.04em] text-[#77746E] sm:text-[13px]">
 										{name}
 									</span>
