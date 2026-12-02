@@ -1,6 +1,7 @@
 'use client';
 
-import { EMAIL_ADDRESS, GITHUB_PROFILE_URL, INSTAGRAM_PROFILE_URL, LINKEDIN_PROFILE_URL } from '@/lib/portfolio-data';
+import { Facebook, Instagram, Linkedin } from 'lucide-react';
+import { EMAIL_ADDRESS, FACEBOOK_PROFILE_URL, INSTAGRAM_PROFILE_URL, LINKEDIN_PROFILE_URL } from '@/lib/portfolio-data';
 
 function LeandroMark() {
 	return (
