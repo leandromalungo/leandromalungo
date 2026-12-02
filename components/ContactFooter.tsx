@@ -7,9 +7,7 @@ import {
 } from '@/lib/portfolio-data';
 import { scrollToSection } from './Navbar';
 
-interface ContactFooterProps { onBookCall: () => void; }
-
-export default function ContactFooter({ onBookCall }: ContactFooterProps) {
+export default function ContactFooter() {
 	return (
 		<footer id="contact" className="bg-white py-16 sm:py-20 scroll-mt-16">
 			<div className="max-w-[1160px] mx-auto px-4 sm:px-6">
@@ -19,7 +17,7 @@ export default function ContactFooter({ onBookCall }: ContactFooterProps) {
 						<h2 className="text-[clamp(2rem,4vw,3.4rem)] font-semibold tracking-[-0.045em] leading-[1.05] text-[#141414] max-w-2xl">Boas ideias começam com uma boa conversa.</h2>
 						<p className="mt-5 text-sm sm:text-base text-[#555] max-w-xl leading-relaxed">Estou aberto a conversas sobre desenvolvimento de produtos, colaboração tecnológica, iniciativas de impacto, oportunidades profissionais e projectos de inovação.</p>
 						<div className="mt-7 flex flex-wrap items-center gap-4">
-							<button type="button" onClick={onBookCall} className="inline-flex items-center gap-2 bg-[#141414] hover:bg-neutral-800 text-white text-sm font-medium px-6 py-3 rounded-full"><span>Enviar uma mensagem</span><ArrowUpRight className="w-4 h-4" /></button>
+							<a href={`mailto:${EMAIL_ADDRESS}`} className="inline-flex items-center gap-2 bg-[#141414] hover:bg-neutral-800 text-white text-sm font-medium px-6 py-3 rounded-full"><span>Enviar uma mensagem</span><ArrowUpRight className="w-4 h-4" /></a>
 							<a href={`mailto:${EMAIL_ADDRESS}`} className="inline-flex items-center gap-2 text-sm font-medium text-[#141414] hover:underline"><Mail className="w-4 h-4" />{EMAIL_ADDRESS}</a>
 						</div>
 					</div>
