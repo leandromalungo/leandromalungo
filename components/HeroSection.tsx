@@ -73,19 +73,19 @@ export default function HeroSection() {
 						transition={{ duration: 0.6, delay: 0.08 }}
 						className="grid auto-rows-[minmax(180px,1fr)] grid-cols-2 gap-3 sm:auto-rows-[minmax(205px,1fr)] lg:auto-rows-[minmax(205px,1fr)] lg:grid-cols-3"
 					>
-						<div className="relative row-span-2 min-h-[380px] overflow-hidden rounded-none bg-[#E5E3DE] sm:min-h-[425px] lg:min-h-[430px]">
+						<div className="relative row-span-2 min-h-[380px] overflow-hidden rounded bg-[#E5E3DE] sm:min-h-[425px] lg:min-h-[430px]">
 							<img
 								src="/1.jpg"
 								alt="Leandro Malungo"
 								className="absolute inset-0 h-full w-full object-cover object-top"
 							/>
-							<div className="absolute inset-x-3 bottom-3 rounded-none bg-white/95 px-4 py-3 shadow-sm backdrop-blur-sm sm:inset-x-4 sm:bottom-4">
+							<div className="absolute inset-x-3 bottom-3 rounded bg-white/95 px-4 py-3 shadow-sm backdrop-blur-sm sm:inset-x-4 sm:bottom-4">
 								<p className="text-[14px] font-bold tracking-[-0.035em] text-[#171716] sm:text-[15px]">Leandro Malungo</p>
 								<p className="mt-0.5 text-[11px] text-[#77736C] sm:text-xs">Software Developer · Founder</p>
 							</div>
 						</div>
 
-						<div className="relative flex min-h-[180px] flex-col justify-between overflow-hidden rounded-none bg-[#DDEEDB] p-5 sm:min-h-[205px] sm:p-6">
+						<div className="relative flex min-h-[180px] flex-col justify-between overflow-hidden rounded bg-[#DDEEDB] p-5 sm:min-h-[205px] sm:p-6">
 							<div className="absolute -right-10 -top-12 h-36 w-36 rounded-full border-[24px] border-white/20" />
 							<h2 className="relative max-w-[190px] text-[clamp(1.2rem,2vw,1.65rem)] font-semibold leading-[1.08] tracking-[-0.06em] text-[#253A2A]">
 								Do conceito à execução.
@@ -95,7 +95,7 @@ export default function HeroSection() {
 							</p>
 						</div>
 
-						<div className="relative flex min-h-[180px] flex-col justify-between overflow-hidden rounded-none bg-[#ECEBE7] p-5 sm:min-h-[205px] sm:p-6">
+						<div className="relative flex min-h-[180px] flex-col justify-between overflow-hidden rounded bg-[#ECEBE7] p-5 sm:min-h-[205px] sm:p-6">
 							<span className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#77736C]">Onde estou</span>
 							<div>
 								<p className="text-[clamp(1.25rem,2vw,1.7rem)] font-semibold leading-[1.05] tracking-[-0.06em] text-[#242321]">Luanda, Angola</p>
@@ -103,7 +103,7 @@ export default function HeroSection() {
 							</div>
 						</div>
 
-						<div className="relative flex min-h-[180px] flex-col justify-between overflow-hidden rounded-none bg-[#DCD2EF] p-5 sm:min-h-[205px] sm:p-6">
+						<div className="relative flex min-h-[180px] flex-col justify-between overflow-hidden rounded bg-[#DCD2EF] p-5 sm:min-h-[205px] sm:p-6">
 							<div className="absolute -right-8 -top-8 h-28 w-28 rounded-full bg-white/20" />
 							<h2 className="relative max-w-[190px] text-[clamp(1.2rem,2vw,1.65rem)] font-semibold leading-[1.08] tracking-[-0.06em] text-[#382C50]">
 								Founder & builder.
@@ -113,7 +113,7 @@ export default function HeroSection() {
 							</p>
 						</div>
 
-						<div className="relative flex min-h-[180px] flex-col justify-between overflow-hidden rounded-none bg-[#F2B27F] p-5 sm:min-h-[205px] sm:p-6">
+						<div className="relative flex min-h-[180px] flex-col justify-between overflow-hidden rounded bg-[#F2B27F] p-5 sm:min-h-[205px] sm:p-6">
 							<div className="absolute -right-10 -top-10 h-40 w-40 rounded-full border-[22px] border-white/20" />
 							<h2 className="relative max-w-[190px] text-[clamp(1.2rem,2vw,1.65rem)] font-semibold leading-[1.08] tracking-[-0.06em] text-[#503522]">
 								Software, dados e IA.
@@ -128,15 +128,16 @@ export default function HeroSection() {
 				<div className="mt-12 border-t border-black/[0.08] pt-6 sm:mt-16 sm:pt-8">
 					<div className="mx-auto grid w-full max-w-[1050px] grid-cols-2 items-center justify-items-center gap-x-3 gap-y-5 min-[420px]:grid-cols-3 sm:grid-cols-4 sm:gap-x-5 sm:gap-y-7 lg:grid-cols-7 lg:gap-x-4">
 						{EXPERIENCE_LOGOS.map(({ name, src, className }) => (
-							<div key={name} className="flex min-h-[58px] w-full min-w-0 items-center justify-center px-1 sm:min-h-[68px] sm:px-2">
+							<div key={name} className="flex min-h-[76px] w-full min-w-0 flex-col items-center justify-center gap-2 px-1 sm:min-h-[84px] sm:px-2">
 								<img
 									src={src}
 									alt={`Logótipo de ${name}`}
 									loading="lazy"
 									referrerPolicy="no-referrer"
-									className={`h-auto max-h-10 w-auto object-contain grayscale opacity-75 transition duration-200 hover:grayscale-0 hover:opacity-100 sm:max-h-12 ${className}`}
+									className={`h-auto max-h-9 w-auto object-contain grayscale opacity-75 transition duration-200 hover:grayscale-0 hover:opacity-100 sm:max-h-10 ${className}`}
 									onError={(event) => { event.currentTarget.style.visibility = 'hidden'; }}
 								/>
+								<span className="text-center text-[9px] font-medium leading-tight text-[#77736C] sm:text-[10px]">{name}</span>
 							</div>
 						))}
 					</div>
