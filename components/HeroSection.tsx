@@ -138,15 +138,8 @@ export default function HeroSection() {
 									loading="lazy"
 									referrerPolicy="no-referrer"
 									className={`h-auto max-h-10 w-auto object-contain grayscale opacity-75 transition duration-200 hover:grayscale-0 hover:opacity-100 sm:max-h-12 ${className}`}
-									onError={(event) => {
-										const fallback = event.currentTarget.nextElementSibling as HTMLElement | null;
-										event.currentTarget.style.display = 'none';
-										if (fallback) fallback.style.display = 'inline-flex';
-									}}
+									onError={(event) => { event.currentTarget.style.visibility = 'hidden'; }}
 								/>
-								<span className="hidden max-w-[145px] items-center justify-center text-center text-[11px] font-bold leading-tight tracking-[-0.04em] text-[#77746E] sm:text-[13px]">
-									{name}
-								</span>
 							</div>
 						))}
 					</div>
