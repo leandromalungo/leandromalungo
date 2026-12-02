@@ -7,13 +7,13 @@ import { EMAIL_ADDRESS, GITHUB_PROFILE_URL } from '@/lib/portfolio-data';
 // Replace these files in /public/logos when the official PNG assets are ready.
 // The wordmark remains visible until its corresponding PNG is added.
 const EXPERIENCE_LOGOS = [
-	{ name: 'Zanecom', src: '/logos/zanecom.svg' },
-	{ name: 'Mundo da Tecnologia', src: '/logos/mundo-da-tecnologia.svg' },
-	{ name: 'EcoAngola', src: '/logos/ecoangola.svg' },
-	{ name: 'PodNerd', src: '/logos/podnerd.svg' },
-	{ name: 'ADN Developer', src: '/logos/adn-developer.svg' },
-	{ name: 'HAGRIA Labs', src: '/logos/hagria-labs.svg' },
-	{ name: 'Global Shapers Community', src: '/logos/global-shapers-community.svg' },
+	{ name: 'Zanecom', src: 'https://www.google.com/s2/favicons?domain=zanecom.ao&sz=128', className: 'max-w-[112px]' },
+	{ name: 'Mundo da Tecnologia', src: 'https://mundotec.ao/wp-content/uploads/2024/12/cropped-cropped-LOGO-PNG-1.png', className: 'max-w-[94px]' },
+	{ name: 'EcoAngola', src: 'https://www.google.com/s2/favicons?domain=ecoangola.com&sz=128', className: 'max-w-[112px]' },
+	{ name: 'PodNerd', src: '/logos/podnerd.svg', className: 'max-w-[132px]' },
+	{ name: 'ADN Developer', src: 'https://www.google.com/s2/favicons?domain=adndeveloper.com&sz=128', className: 'max-w-[112px]' },
+	{ name: 'HAGRIA Labs', src: 'https://www.google.com/s2/favicons?domain=hagrialabs.com&sz=128', className: 'max-w-[112px]' },
+	{ name: 'Global Shapers Community', src: 'https://commons.wikimedia.org/wiki/Special:Redirect/file/Global_Shapers_Logo.svg', className: 'max-w-[112px]' },
 ] as const;
 
 export default function HeroSection() {
@@ -125,31 +125,32 @@ export default function HeroSection() {
 					</motion.div>
 				</div>
 
-				<div className="mt-14 border-t border-black/[0.08] pt-7 sm:mt-16 sm:pt-8">
-					<p className="mb-7 text-center text-[10px] font-semibold uppercase tracking-[0.17em] text-[#96928B] sm:text-[11px]">
+				<div className="mt-12 border-t border-black/[0.08] pt-6 sm:mt-16 sm:pt-8">
+					<p className="mb-6 text-center text-[9px] font-semibold uppercase tracking-[0.14em] text-[#96928B] sm:mb-7 sm:text-[11px] sm:tracking-[0.17em]">
 						Organizações, projectos e comunidades do meu percurso
 					</p>
-					<div className="grid grid-cols-2 items-center gap-x-5 gap-y-6 sm:grid-cols-4 lg:grid-cols-7 lg:gap-x-4">
-						{EXPERIENCE_LOGOS.map(({ name, src }) => (
-							<div key={name} className="flex min-h-12 items-center justify-center px-1">
-								<div className="flex h-12 w-full items-center justify-center">
-									<img
-										src={src}
-										alt={`Logótipo de ${name}`}
-										className="max-h-10 max-w-[145px] object-contain"
-										onLoad={(event) => {
+					<div className="mx-auto grid w-full max-w-[1050px] grid-cols-2 items-center justify-items-center gap-x-3 gap-y-5 min-[420px]:grid-cols-3 sm:grid-cols-4 sm:gap-x-5 sm:gap-y-7 lg:grid-cols-7 lg:gap-x-4">
+						{EXPERIENCE_LOGOS.map(({ name, src, className }) => (
+							<div key={name} className="flex min-h-[58px] w-full min-w-0 items-center justify-center px-1 sm:min-h-[68px] sm:px-2">
+								<img
+									src={src}
+									alt={`Logótipo de ${name}`}
+									loading="lazy"
+									referrerPolicy="no-referrer"
+									className={`h-auto max-h-10 w-auto object-contain grayscale opacity-75 transition duration-200 hover:grayscale-0 hover:opacity-100 sm:max-h-12 ${className}`}
+									onError={(event) => {
 										const fallback = event.currentTarget.nextElementSibling as HTMLElement | null;
-										if (fallback) fallback.style.display = 'none';
+										event.currentTarget.style.display = 'none';
+										if (fallback) fallback.style.display = 'inline-flex';
 									}}
-									onError={(event) => { event.currentTarget.style.display = 'none'; }}
 								/>
-									<span className="max-w-[150px] text-center text-[12px] font-bold leading-tight tracking-[-0.04em] text-[#77746E] sm:text-[13px]">
-										{name}
-									</span>
-								</div>
+								<span className="hidden max-w-[145px] items-center justify-center text-center text-[11px] font-bold leading-tight tracking-[-0.04em] text-[#77746E] sm:text-[13px]">
+									{name}
+								</span>
 							</div>
 						))}
 					</div>
+				</div>
 				</div>
 			</div>
 		</section>
