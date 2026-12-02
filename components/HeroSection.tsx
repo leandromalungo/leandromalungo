@@ -7,13 +7,13 @@ import { EMAIL_ADDRESS, GITHUB_PROFILE_URL } from '@/lib/portfolio-data';
 // Replace these files in /public/logos when the official PNG assets are ready.
 // The wordmark remains visible until its corresponding PNG is added.
 const EXPERIENCE_LOGOS = [
-	{ name: 'Zanecom', src: '/logos/zanecom.png' },
-	{ name: 'Mundo da Tecnologia', src: '/logos/mundo-da-tecnologia.png' },
-	{ name: 'EcoAngola', src: '/logos/ecoangola.png' },
-	{ name: 'PodNerd', src: '/logos/podnerd.png' },
-	{ name: 'ADN Developer', src: '/logos/adn-developer.png' },
-	{ name: 'HAGRIA Labs', src: '/logos/hagria-labs.png' },
-	{ name: 'Global Shapers Community', src: '/logos/global-shapers-community.png' },
+	{ name: 'Zanecom', src: '/logos/zanecom.svg' },
+	{ name: 'Mundo da Tecnologia', src: '/logos/mundo-da-tecnologia.svg' },
+	{ name: 'EcoAngola', src: '/logos/ecoangola.svg' },
+	{ name: 'PodNerd', src: '/logos/podnerd.svg' },
+	{ name: 'ADN Developer', src: '/logos/adn-developer.svg' },
+	{ name: 'HAGRIA Labs', src: '/logos/hagria-labs.svg' },
+	{ name: 'Global Shapers Community', src: '/logos/global-shapers-community.svg' },
 ] as const;
 
 export default function HeroSection() {
