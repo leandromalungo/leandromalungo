@@ -2,6 +2,7 @@
 
 import { motion } from 'motion/react';
 import { ArrowUpRight, MapPin } from 'lucide-react';
+import Link from 'next/link';
 import { EMAIL_ADDRESS, GITHUB_PROFILE_URL } from '@/lib/portfolio-data';
 
 // Replace these files in /public/logos when the official PNG assets are ready.
@@ -51,14 +52,12 @@ export default function HeroSection() {
 								</span>
 							</a>
 
-							<a
-								href={GITHUB_PROFILE_URL}
-								target="_blank"
-								rel="noreferrer"
-								className="text-[13px] font-semibold text-[#4F4D48] underline decoration-black/20 underline-offset-4 transition-colors hover:text-black"
+							<Link
+								href="/projects"
+								className="inline-flex items-center gap-2 rounded-full border border-black/15 px-5 py-3 text-[13px] font-semibold text-[#4F4D48] transition-colors hover:border-black/35 hover:text-black"
 							>
-								Explorar projectos
-							</a>
+								Ver projectos <ArrowUpRight className="h-4 w-4" />
+							</Link>
 						</div>
 
 						<div className="mt-7 inline-flex items-center gap-2 text-[12px] font-medium text-[#77736C]">
