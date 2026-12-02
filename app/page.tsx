@@ -2,6 +2,7 @@
 
 import Navbar from '@/components/Navbar';
 import HeroSection from '@/components/HeroSection';
+import ContactFooter from '@/components/ContactFooter';
 
 export default function Home() {
 	return (
@@ -10,6 +11,7 @@ export default function Home() {
 			<main>
 				<HeroSection />
 			</main>
+			<ContactFooter />
 		</div>
 	);
 }
