@@ -2,6 +2,25 @@
 
 import { EMAIL_ADDRESS, GITHUB_PROFILE_URL, INSTAGRAM_PROFILE_URL, LINKEDIN_PROFILE_URL } from '@/lib/portfolio-data';
 
+function LeandroMark() {
+	return (
+		<svg
+			viewBox="0 0 48 48"
+			role="img"
+			aria-labelledby="leandro-mark-title"
+			className="h-10 w-10 shrink-0"
+			fill="none"
+			xmlns="http://www.w3.org/2000/svg"
+		>
+			<title id="leandro-mark-title">Símbolo LM — Leandro Malungo</title>
+			<rect x="1" y="1" width="46" height="46" rx="15" fill="#171716" />
+			<path d="M12 12V34H24" stroke="#F7F7F5" strokeWidth="4.2" strokeLinecap="round" strokeLinejoin="round" />
+			<path d="M24 34V19L31 27L38 19V34" stroke="#F7F7F5" strokeWidth="4.2" strokeLinecap="round" strokeLinejoin="round" />
+			<circle cx="37.5" cy="11" r="3" fill="#D58C4D" />
+		</svg>
+	);
+}
+
 export default function Navbar() {
 	return (
 		<header className="relative z-40 w-full bg-[#F7F7F5]">
@@ -11,9 +30,7 @@ export default function Navbar() {
 					aria-label="Leandro Malungo — início"
 					className="flex shrink-0 items-center gap-2.5 text-[#141414]"
 				>
-					<span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#141414] text-[11px] font-bold tracking-[-0.06em] text-white">
-						LM
-					</span>
+					<LeandroMark />
 					<span className="text-[15px] font-bold tracking-[-0.045em] sm:text-[17px]">Leandro Malungo</span>
 				</a>
 
