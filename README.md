@@ -11,13 +11,13 @@ I'm **Leandro Malungo**, a software developer based in Angola, Luanda. My work c
 **Frontend &amp; Mobile**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,angular,tailwind,reactnative&theme=dark&perline=9" width="360" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Angular, Tailwind CSS and React Native" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,angular,tailwind,reactnative,flutter,dart&theme=dark&perline=11" width="440" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Angular, Tailwind CSS, React Native, Flutter and Dart" />
 </p>
 
 **Backend &amp; APIs**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,fastapi,django,flask,php,laravel&theme=dark&perline=9" width="360" alt="Node.js, Express, NestJS, Python, FastAPI, Django, Flask, PHP and Laravel" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,fastapi,django,flask,php,laravel,go,gin,fiber&theme=dark&perline=12" width="480" alt="Node.js, Express, NestJS, Python, FastAPI, Django, Flask, PHP, Laravel, Go, Gin and Fiber" />
 </p>
 
 **Databases, Cloud &amp; DevOps**
