@@ -38,7 +38,7 @@ I'm **Leandro Malungo**, a software developer based in Angola, Luanda. My work c
   <img src="https://cdn.simpleicons.org/laravel/808080" height="36" alt="Laravel" />
   <img src="https://cdn.simpleicons.org/go/808080" height="36" alt="Go" />
   <img src="https://cdn.simpleicons.org/gin/808080" height="36" alt="Gin" />
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/fiber.svg" height="36" alt="Fiber" />
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/go.svg" height="36" alt="Fiber (Go framework)" />
 </p>
 
 **Databases, Cloud &amp; DevOps**
