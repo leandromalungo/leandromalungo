@@ -38,7 +38,7 @@ I'm **Leandro Malungo**, a software developer based in Angola, Luanda. My work c
   <img src="https://cdn.simpleicons.org/laravel/808080" height="36" alt="Laravel" />
   <img src="https://cdn.simpleicons.org/go/808080" height="36" alt="Go" />
   <img src="https://cdn.simpleicons.org/gin/808080" height="36" alt="Gin" />
-  <img src="https://cdn.simpleicons.org/fiber/808080" height="36" alt="Fiber" />
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/fiber.svg" height="36" alt="Fiber" />
 </p>
 
 **Databases, Cloud &amp; DevOps**
@@ -51,12 +51,12 @@ I'm **Leandro Malungo**, a software developer based in Angola, Luanda. My work c
   <img src="https://cdn.simpleicons.org/supabase/808080" height="36" alt="Supabase" />
   <img src="https://cdn.simpleicons.org/docker/808080" height="36" alt="Docker" />
   <img src="https://cdn.simpleicons.org/kubernetes/808080" height="36" alt="Kubernetes" />
-  <img src="https://cdn.simpleicons.org/amazonaws/808080" height="36" alt="AWS" />
-  <img src="https://cdn.simpleicons.org/microsoftazure/808080" height="36" alt="Microsoft Azure" />
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/amazonaws.svg" height="36" alt="AWS" />
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/microsoftazure.svg" height="36" alt="Microsoft Azure" />
   <img src="https://cdn.simpleicons.org/googlecloud/808080" height="36" alt="Google Cloud" />
   <img src="https://cdn.simpleicons.org/linux/808080" height="36" alt="Linux" />
   <img src="https://cdn.simpleicons.org/grafana/808080" height="36" alt="Grafana" />
-  <img src="https://cdn.simpleicons.org/zabbix/808080" height="36" alt="Zabbix" />
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/zabbix.svg" height="36" alt="Zabbix" />
 </p>
 
 **Tools &amp; Workflow**
@@ -69,6 +69,6 @@ I'm **Leandro Malungo**, a software developer based in Angola, Luanda. My work c
   <img src="https://cdn.simpleicons.org/terraform/808080" height="36" alt="Terraform" />
   <img src="https://cdn.simpleicons.org/postman/808080" height="36" alt="Postman" />
   <img src="https://cdn.simpleicons.org/figma/808080" height="36" alt="Figma" />
-  <img src="https://cdn.simpleicons.org/visualstudiocode/808080" height="36" alt="Visual Studio Code" />
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/visualstudiocode.svg" height="36" alt="Visual Studio Code" />
 </p>
 
