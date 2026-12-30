@@ -11,24 +11,64 @@ I'm **Leandro Malungo**, a software developer based in Angola, Luanda. My work c
 **Frontend &amp; Mobile**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,angular,tailwind,reactnative,flutter,dart&theme=dark&perline=11" width="440" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Angular, Tailwind CSS, React Native, Flutter and Dart" />
+  <img src="https://cdn.simpleicons.org/html5/808080" height="36" alt="HTML5" />
+  <img src="https://cdn.simpleicons.org/css/808080" height="36" alt="CSS" />
+  <img src="https://cdn.simpleicons.org/javascript/808080" height="36" alt="JavaScript" />
+  <img src="https://cdn.simpleicons.org/typescript/808080" height="36" alt="TypeScript" />
+  <img src="https://cdn.simpleicons.org/react/808080" height="36" alt="React" />
+  <img src="https://cdn.simpleicons.org/nextdotjs/808080" height="36" alt="Next.js" />
+  <img src="https://cdn.simpleicons.org/angular/808080" height="36" alt="Angular" />
+  <img src="https://cdn.simpleicons.org/tailwindcss/808080" height="36" alt="Tailwind CSS" />
+  <img src="https://cdn.simpleicons.org/react/808080" height="36" alt="React Native" />
+  <img src="https://cdn.simpleicons.org/flutter/808080" height="36" alt="Flutter" />
+  <img src="https://cdn.simpleicons.org/dart/808080" height="36" alt="Dart" />
 </p>
 
 **Backend &amp; APIs**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,fastapi,django,flask,php,laravel,go,gin,fiber&theme=dark&perline=12" width="480" alt="Node.js, Express, NestJS, Python, FastAPI, Django, Flask, PHP, Laravel, Go, Gin and Fiber" />
+  <img src="https://cdn.simpleicons.org/nodedotjs/808080" height="36" alt="Node.js" />
+  <img src="https://cdn.simpleicons.org/express/808080" height="36" alt="Express" />
+  <img src="https://cdn.simpleicons.org/nestjs/808080" height="36" alt="NestJS" />
+  <img src="https://cdn.simpleicons.org/python/808080" height="36" alt="Python" />
+  <img src="https://cdn.simpleicons.org/fastapi/808080" height="36" alt="FastAPI" />
+  <img src="https://cdn.simpleicons.org/django/808080" height="36" alt="Django" />
+  <img src="https://cdn.simpleicons.org/flask/808080" height="36" alt="Flask" />
+  <img src="https://cdn.simpleicons.org/php/808080" height="36" alt="PHP" />
+  <img src="https://cdn.simpleicons.org/laravel/808080" height="36" alt="Laravel" />
+  <img src="https://cdn.simpleicons.org/go/808080" height="36" alt="Go" />
+  <img src="https://cdn.simpleicons.org/gin/808080" height="36" alt="Gin" />
+  <img src="https://cdn.simpleicons.org/fiber/808080" height="36" alt="Fiber" />
 </p>
 
 **Databases, Cloud &amp; DevOps**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,firebase,supabase,docker,kubernetes,aws,azure,gcp,linux,grafana&theme=dark&perline=12" width="480" alt="PostgreSQL, MySQL, Redis, Firebase, Supabase, Docker, Kubernetes, AWS, Azure, Google Cloud, Linux and Grafana" />
-  <img src="https://img.shields.io/badge/Zabbix-DC382D?style=for-the-badge&logo=zabbix&logoColor=white" height="24" alt="Zabbix" />
+  <img src="https://cdn.simpleicons.org/postgresql/808080" height="36" alt="PostgreSQL" />
+  <img src="https://cdn.simpleicons.org/mysql/808080" height="36" alt="MySQL" />
+  <img src="https://cdn.simpleicons.org/redis/808080" height="36" alt="Redis" />
+  <img src="https://cdn.simpleicons.org/firebase/808080" height="36" alt="Firebase" />
+  <img src="https://cdn.simpleicons.org/supabase/808080" height="36" alt="Supabase" />
+  <img src="https://cdn.simpleicons.org/docker/808080" height="36" alt="Docker" />
+  <img src="https://cdn.simpleicons.org/kubernetes/808080" height="36" alt="Kubernetes" />
+  <img src="https://cdn.simpleicons.org/amazonaws/808080" height="36" alt="AWS" />
+  <img src="https://cdn.simpleicons.org/microsoftazure/808080" height="36" alt="Microsoft Azure" />
+  <img src="https://cdn.simpleicons.org/googlecloud/808080" height="36" alt="Google Cloud" />
+  <img src="https://cdn.simpleicons.org/linux/808080" height="36" alt="Linux" />
+  <img src="https://cdn.simpleicons.org/grafana/808080" height="36" alt="Grafana" />
+  <img src="https://cdn.simpleicons.org/zabbix/808080" height="36" alt="Zabbix" />
 </p>
 
 **Tools &amp; Workflow**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,gitlab,terraform,postman,figma,vscode&theme=dark&perline=8" width="320" alt="Git, GitHub, GitHub Actions, GitLab, Terraform, Postman, Figma and Visual Studio Code" />
+  <img src="https://cdn.simpleicons.org/git/808080" height="36" alt="Git" />
+  <img src="https://cdn.simpleicons.org/github/808080" height="36" alt="GitHub" />
+  <img src="https://cdn.simpleicons.org/githubactions/808080" height="36" alt="GitHub Actions" />
+  <img src="https://cdn.simpleicons.org/gitlab/808080" height="36" alt="GitLab" />
+  <img src="https://cdn.simpleicons.org/terraform/808080" height="36" alt="Terraform" />
+  <img src="https://cdn.simpleicons.org/postman/808080" height="36" alt="Postman" />
+  <img src="https://cdn.simpleicons.org/figma/808080" height="36" alt="Figma" />
+  <img src="https://cdn.simpleicons.org/visualstudiocode/808080" height="36" alt="Visual Studio Code" />
 </p>
+
